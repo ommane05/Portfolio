@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Om Mane - Software Developer Portfolio. Passionate about creating impactful solutions through code.">
+    <meta name="keywords" content="Om Mane, Software Developer, Full Stack Developer, MERN, React, Node.js">
+    <meta name="author" content="Om Mane">
+    <title>Om Mane | Software Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-text">Om<span class="logo-accent">.Mane</span></span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#techstack" class="nav-link">Techstack</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-social">
+                <a href="https://github.com/ommane05" target="_blank" class="social-link" aria-label="GitHub"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/om-mane-6835692a9" target="_blank" class="social-link"
+                    aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:ommane560@gmail.com" class="social-link" aria-label="Email"><i
+                        class="fas fa-envelope"></i></a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Hero Section -->
+        <section id="home" class="section hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-greeting">
+                        <span class="greeting-line"></span>
+                        <span class="greeting-text">Hello, I'm</span>
+                    </div>
+                    <h1 class="hero-name">Om Mane</h1>
+                    <h2 class="hero-title">
+                        <span class="title-static">I'm a </span>
+                        <span class="title-dynamic" id="typed-text"></span>
+                        <span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        Passionate Software Developer with a keen eye for creating impactful digital solutions.
+                        I transform ideas into elegant, efficient, and user-friendly applications that make a
+                        difference.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="https://drive.google.com/file/d/1YpqUznMH0M86452v5nOGANuEh8MkYdCP/view?usp=sharing"
+                            target="_blank" class="btn btn-primary">
+                            <i class="fas fa-file-alt"></i>
+                            <span>See my resume</span>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Get in touch</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <div class="image-glow"></div>
+                        <img src="profile.jpg" alt="Om Mane - Software Developer" class="profile-img">
+                        <div class="floating-shapes">
+                            <div class="shape shape-1"><i class="fab fa-react"></i></div>
+                            <div class="shape shape-2"><i class="fab fa-node-js"></i></div>
+                            <div class="shape shape-3"><i class="fab fa-js-square"></i></div>
+                            <div class="shape shape-4"><i class="fas fa-database"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get To Know</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                <div class="about-content">
+                    <div class="about-image">
+                        <div class="about-img-wrapper">
+                            <img src="profile.jpg" alt="Om Mane" class="about-img">
+                            <div class="about-img-border"></div>
+                        </div>
+                        <div class="experience-badge">
+                            <span class="exp-number">2025</span>
+                            <span class="exp-text">Graduate</span>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <div class="about-cards">
+                            <div class="about-card">
+                                <i class="fas fa-graduation-cap"></i>
+                                <h3>Education</h3>
+                                <p>B.Tech Graduate from GH Raisoni College of Engineering & Management, Pune</p>
+                            </div>
+                            <div class="about-card">
+                                <i class="fas fa-code"></i>
+                                <h3>Experience</h3>
+                                <p>Full Stack Development with MERN Stack & Modern Technologies</p>
+                            </div>
+                            <div class="about-card">
+                                <i class="fas fa-rocket"></i>
+                                <h3>Projects</h3>
+                                <p>2+ Real-world Projects Built & Deployed</p>
+                            </div>
+                        </div>
+                        <div class="about-description">
+                            <p>
+                                Hi there! I'm <strong>Om Mane</strong>, a passionate Software Developer and recent
+                                graduate from
+                                <strong>GH Raisoni College of Engineering and Management, Pune</strong>. My journey in
+                                tech started
+                                with curiosity and has evolved into a deep love for building solutions that solve
+                                real-world problems.
+                            </p>
+                            <p>
+                                My educational journey began at <strong>Sinhgad Public School, Solapur</strong> where I
+                                completed my 10th grade,
+                                followed by my 12th from <strong>Pratibha International School and Jr. College</strong>.
+                                Throughout my academic
+                                journey, I've developed a strong foundation in computer science fundamentals and
+                                software development practices.
+                            </p>
+                            <p>
+                                When I'm not coding, you'll find me on the <strong>football field</strong> or planning
+                                my next
+                                <strong>travel adventure</strong>. I believe in the power of continuous learning and
+                                pushing boundaries
+                                to create innovative solutions. My goal is to become a skilled software engineer who
+                                contributes to
+                                building products that make a meaningful impact on people's lives.
+                            </p>
+                        </div>
+                        <a href="#contact" class="btn btn-primary">
+                            <span>Let's Connect</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Recent Work</span>
+                    <h2 class="section-title">Projects</h2>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1: TrafficIQ -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/ommane05/TrafficIQ" target="_blank" class="project-link"
+                                        aria-label="View Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-icon-display">
+                                <i class="fas fa-traffic-light"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Computer Vision</span>
+                                <span class="tag">AI/ML</span>
+                                <span class="tag">React</span>
+                            </div>
+                            <h3 class="project-title">Smart Traffic Flow System (TrafficIQ)</h3>
+                            <p class="project-description">
+                                An intelligent traffic management system that uses computer vision and AI to analyze
+                                real-time traffic flow and optimize signal timing. Features vehicle density detection,
+                                adaptive signal control, and a modern React dashboard for monitoring.
+                            </p>
+                            <div class="project-tech">
+                                <span><i class="fab fa-python"></i> Python</span>
+                                <span><i class="fab fa-react"></i> React</span>
+                                <span><i class="fas fa-brain"></i> OpenCV</span>
+                            </div>
+                            <a href="https://github.com/ommane05/TrafficIQ" target="_blank" class="project-btn">
+                                View Project <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Real Estate MERN -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/ommane05" target="_blank" class="project-link"
+                                        aria-label="View Code">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-icon-display">
+                                <i class="fas fa-home"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Express</span>
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                            </div>
+                            <h3 class="project-title">Real Estate Web Platform (MERN)</h3>
+                            <p class="project-description">
+                                A full-stack property listing platform with secure authentication and image uploads.
+                                Features JWT + Google OAuth authentication, comprehensive CRUD operations, advanced
+                                search & filter functionality, and Redux-powered global state management.
+                            </p>
+                            <div class="project-tech">
+                                <span><i class="fab fa-react"></i> React</span>
+                                <span><i class="fab fa-node-js"></i> Node.js</span>
+                                <span><i class="fas fa-database"></i> MongoDB</span>
+                            </div>
+                            <a href="https://github.com/ommane05" target="_blank" class="project-btn">
+                                View Project <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Techstack Section -->
+        <section id="techstack" class="section techstack-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">What I Know</span>
+                    <h2 class="section-title">Tech Stack</h2>
+                </div>
+                <div class="techstack-grid">
+                    <!-- Programming Languages -->
+                    <div class="tech-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-code"></i>
+                            Programming Languages
+                        </h3>
+                        <div class="tech-items">
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fab fa-java"></i></div>
+                                <span>Java</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fas fa-copyright"></i></div>
+                                <span>C++</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fab fa-js-square"></i></div>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frameworks -->
+                    <div class="tech-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-layer-group"></i>
+                            Frameworks & Libraries
+                        </h3>
+                        <div class="tech-items">
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fab fa-react"></i></div>
+                                <span>ReactJS</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fab fa-node-js"></i></div>
+                                <span>Node.js</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fas fa-server"></i></div>
+                                <span>Express.js</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fas fa-atom"></i></div>
+                                <span>Redux</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Databases & Cloud -->
+                    <div class="tech-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-database"></i>
+                            Databases & Cloud
+                        </h3>
+                        <div class="tech-items">
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fas fa-leaf"></i></div>
+                                <span>MongoDB</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fas fa-database"></i></div>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fab fa-aws"></i></div>
+                                <span>AWS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="tech-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-tools"></i>
+                            Tools & Technologies
+                        </h3>
+                        <div class="tech-items">
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fab fa-git-alt"></i></div>
+                                <span>Git</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fab fa-github"></i></div>
+                                <span>GitHub</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fas fa-plug"></i></div>
+                                <span>REST APIs</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fas fa-tasks"></i></div>
+                                <span>Agile</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Coursework -->
+                    <div class="tech-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-book"></i>
+                            Core Competencies
+                        </h3>
+                        <div class="tech-items">
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fas fa-cubes"></i></div>
+                                <span>OOP</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fas fa-table"></i></div>
+                                <span>DBMS</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fas fa-project-diagram"></i></div>
+                                <span>SDLC</span>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-icon"><i class="fas fa-vial"></i></div>
+                                <span>STLC</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Let's work together!</h3>
+                        <p>
+                            I'm currently looking for new opportunities. Whether you have a question,
+                            a project idea, or just want to say hi, feel free to reach out!
+                        </p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>Email</span>
+                                    <a href="mailto:ommane560@gmail.com">ommane560@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>LinkedIn</span>
+                                    <a href="https://www.linkedin.com/in/om-mane-6835692a9" target="_blank">Om Mane</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fab fa-github"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>GitHub</span>
+                                    <a href="https://github.com/ommane05" target="_blank">ommane05</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span>Location</span>
+                                    <p>Pune, Maharashtra, India</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://github.com/ommane05" target="_blank" class="social-btn"
+                                aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/om-mane-6835692a9" target="_blank" class="social-btn"
+                                aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="mailto:ommane560@gmail.com" class="social-btn" aria-label="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrapper">
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" rows="5"
+                                    placeholder="Hello Om, I'd like to discuss..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <i class="fas fa-paper-plane"></i>
+                                <span>Send Message</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span>Om<span class="logo-accent">.Mane</span></span>
+                </div>
+                <p class="footer-text">
+                    Designed & Built by <strong>Om Mane</strong> with ❤️
+                </p>
+                <p class="footer-copyright">
+                    © 2025 All Rights Reserved
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
